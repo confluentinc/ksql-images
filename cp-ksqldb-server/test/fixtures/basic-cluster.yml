@@ -13,7 +13,7 @@ services:
 
   kafka:
     hostname: kafka
-    image: "${DOCKER_TEST_REGISTRY}confluentinc/cp-enterprise-kafka:${DOCKER_TEST_TAG}"
+    image: "${DOCKER_TEST_REGISTRY}confluentinc/cp-server:${DOCKER_TEST_TAG}"
     depends_on:
       - zookeeper
     environment:
